@@ -150,10 +150,17 @@ CORS_ALLOWED_ORIGINS = env.list(
     'CORS_ALLOWED_ORIGINS',
     default=[
         "https://invoiceflow-app-frontend.vercel.app",
+        "https://invoiceflow-app-frontend-aayushbhakares-projects.vercel.app",
         "http://localhost:5500",
         "http://127.0.0.1:5500",
         "http://localhost:5501",
         "http://127.0.0.1:5501",
+    ],
+)
+CORS_ALLOWED_ORIGIN_REGEXES = env.list(
+    'CORS_ALLOWED_ORIGIN_REGEXES',
+    default=[
+        r"^https://invoiceflow-app-frontend.*\.vercel\.app$",
     ],
 )
 
@@ -161,6 +168,7 @@ CSRF_TRUSTED_ORIGINS = env.list(
     'CSRF_TRUSTED_ORIGINS',
     default=[
         "https://invoiceflow-app-frontend.vercel.app",
+        "https://invoiceflow-app-frontend-aayushbhakares-projects.vercel.app",
         "https://invoiceflow-app-wgz2.onrender.com",
     ],
 )
