@@ -414,7 +414,7 @@ class ForgotPasswordView(APIView):
             reset_token = PasswordResetToken.objects.create(user=user)
             frontend_url = (
                 request.headers.get('Origin')
-                or getattr(settings, 'PAYMENT_BASE_URL', 'https://invoiceflow-app-nine.vercel.app')
+                or getattr(settings, 'PAYMENT_BASE_URL', 'https://invoiceflow-app-frontend.vercel.app')
             ).rstrip('/')
             reset_link = f"{frontend_url}/reset-password.html?token={reset_token.token}"
             

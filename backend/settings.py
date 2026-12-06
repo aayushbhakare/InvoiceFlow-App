@@ -24,7 +24,7 @@ RAZORPAY_WEBHOOK_SECRET = env('RAZORPAY_WEBHOOK_SECRET', default='')
 
 SWIFTPAY_API_URL = env('SWIFTPAY_API_URL', default='http://127.0.0.1:8001/api/v1/payments/')
 SWIFTPAY_WEBHOOK_SECRET = env('SWIFTPAY_WEBHOOK_SECRET', default='')
-PAYMENT_BASE_URL = env('PAYMENT_BASE_URL', default='https://invoiceflow-app-nine.vercel.app')
+PAYMENT_BASE_URL = env('PAYMENT_BASE_URL', default='https://invoiceflow-app-frontend.vercel.app')
 FRONTEND_BASE_URL = env('FRONTEND_BASE_URL', default='http://127.0.0.1:5500')
 
 TWILIO_ACCOUNT_SID = env('TWILIO_ACCOUNT_SID', default='')
@@ -149,7 +149,7 @@ CORS_ALLOW_ALL_ORIGINS = False
 CORS_ALLOWED_ORIGINS = env.list(
     'CORS_ALLOWED_ORIGINS',
     default=[
-        "https://invoiceflow-app-nine.vercel.app",
+        "https://invoiceflow-app-frontend.vercel.app",
         "http://localhost:5500",
         "http://127.0.0.1:5500",
         "http://localhost:5501",
@@ -160,8 +160,8 @@ CORS_ALLOWED_ORIGINS = env.list(
 CSRF_TRUSTED_ORIGINS = env.list(
     'CSRF_TRUSTED_ORIGINS',
     default=[
-        "https://invoiceflow-app-nine.vercel.app",
-        "https://invoiceflow-backend-fsuv.onrender.com",
+        "https://invoiceflow-app-frontend.vercel.app",
+        "https://invoiceflow-app-wgz2.onrender.com",
     ],
 )
 if RENDER_EXTERNAL_HOSTNAME:

@@ -1,5 +1,5 @@
 // Production backend on Render; falls back to local Django server during local development
-var DEFAULT_PROD_API_URL = 'https://invoiceflow-backend-fsuv.onrender.com/api';
+var DEFAULT_PROD_API_URL = 'https://invoiceflow-app-wgz2.onrender.com/api';
 var BASE_API_URL = window.BASE_API_URL || (
     ['127.0.0.1', 'localhost'].includes(window.location.hostname)
         ? 'http://127.0.0.1:8000/api'
